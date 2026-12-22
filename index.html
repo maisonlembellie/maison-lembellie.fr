@@ -29,9 +29,6 @@
 :root{--terra:#A83C16;--terra-l:#c4501f;--terra-p:#f7ece5;--black:#1D1D1B;--linen:#faf6f0;--stone:#e8dfd4;--muted:#7a6e66}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-
-<meta name="msvalidate.01" content="71269B2663E55BE06BD89E734BC56DCC" />
-
 body{font-family:'ElMessiri',sans-serif;background:var(--linen);color:var(--black);overflow-x:hidden}
 
 /* NAV */
@@ -91,9 +88,9 @@ section{padding:95px 5%}
 /* Room panels */
 .chpanel{display:none;max-width:1060px;margin:0 auto;animation:fu .5s forwards}
 .chpanel.active{display:grid;grid-template-columns:1.15fr 1fr;gap:0;border-radius:6px;overflow:hidden;box-shadow:0 10px 50px rgba(168,60,22,.11)}
-.chphotos{position:relative;overflow:hidden;min-height:420px}
+.chphotos{position:relative;overflow:hidden}
 .chphotos img.ch-slide{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
-.chphotos img.ch-slide.active{opacity:1}
+.chphotos img.ch-slide.active{opacity:1;position:relative}
 .ch-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:4;background:rgba(255,255,255,.18);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.3);color:white;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .25s,transform .25s;font-size:1rem;line-height:1;user-select:none}
 .ch-arrow:hover{background:rgba(255,255,255,.35);transform:translateY(-50%) scale(1.1)}
 .ch-arrow.prev{left:12px}
@@ -327,9 +324,8 @@ footer p{font-size:.69rem;font-weight:300;color:rgba(255,255,255,.38)}
 
 @keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
 @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
-.rv{opacity:1;transform:none}
-body.js-ok .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
-body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.vis{opacity:1;transform:translateY(0)}
 
 @media(max-width:980px){
   #apropos,.ci,.tw{grid-template-columns:1fr;gap:2.5rem}
@@ -352,17 +348,16 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
   .afs{grid-template-columns:1fr}
   .to-wrap{grid-template-columns:1fr}
 }
+#petitdej{background:#fff}
+.pdj{max-width:980px;margin:0 auto}
+.pdj-cols{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.2rem}
+.pdj h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:var(--terra);margin-bottom:.6rem}
+.pdj-l{list-style:none;margin-top:1rem}
+.pdj-l li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--stone);font-size:.9rem;font-weight:300;color:var(--black)}
+.pdj-l b{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;white-space:nowrap}
+@media(max-width:700px){.pdj-cols{grid-template-columns:1fr;gap:2.4rem}}
 </style>
 </head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QF0YVYJ7G9"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-QF0YVYJ7G9');
-</script>
 <body>
 
 <!-- NAV -->
@@ -373,6 +368,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
 </a>
 <ul class="nl">
   <li><a href="#chambres">Chambres</a></li>
+  <li><a href="#petitdej">Petit-déjeuner</a></li>
   <li><a href="#table">Table d'hôtes</a></li>
   <li><a href="#tableouverte">Table ouverte</a></li>
   <li><a href="#dest">Alentours</a></li>
@@ -441,7 +437,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     </div>
     <div class="chprice">
       <div>
-        <div class="chpn">77€ – 82€</div>
+        <div class="chpn">82€ – 87€</div>
         <div class="chpl">par nuit · 1 ou 2 personnes<br>Petit-déjeuner inclus · TDS incluse</div>
       </div>
     </div>
@@ -477,7 +473,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     </div>
     <div class="chprice">
       <div>
-        <div class="chpn">77€ – 82€</div>
+        <div class="chpn">82€ – 87€</div>
         <div class="chpl">par nuit · 1 ou 2 personnes<br>Petit-déjeuner inclus · TDS incluse</div>
       </div>
     </div>
@@ -504,7 +500,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     <div class="chname"><em>Sésame</em></div>
     <p class="chdesc">Ambiance naturelle et douce, tête de lit en rotin, luminaires bambou et salle de bain baignoire. Une chambre généreuse aux matières chaleureuses, idéale pour un séjour ressourçant.</p>
     <div class="chtags">
-      <span class="chtag2">Lit double</span>
+      <span class="chtag2">Lit double ou twin</span>
       <span class="chtag2">SDB privée</span>
       <span class="chtag2">Baignoire</span>
       <span class="chtag2">Rotin & bambou</span>
@@ -512,8 +508,8 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     </div>
     <div class="chprice">
       <div>
-        <div class="chpn">77€ – 82€</div>
-        <div class="chpl">par nuit · 1 ou 2 personnes<br>Petit-déjeuner inclus · TDS incluse</div>
+        <div class="chpn">82€ – 87€</div>
+        <div class="chpl">par nuit · 1 ou 2 personnes<br>Option twin : +3€<br>Petit-déjeuner inclus · TDS incluse</div>
       </div>
     </div>
     <div class="chactions">
@@ -546,8 +542,8 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     </div>
     <div class="chprice">
       <div>
-        <div class="chpn">82€ – 95€</div>
-        <div class="chpl">par nuit · jusqu'à 3 personnes<br>Petit-déjeuner inclus · TDS incluse</div>
+        <div class="chpn">87€ – 97€</div>
+        <div class="chpl">par nuit · 87€ (1 pers.) · 92€ (2 pers.) · 97€ (3 pers.)<br>Petit-déjeuner inclus · TDS incluse</div>
       </div>
     </div>
     <div class="chactions">
@@ -556,7 +552,33 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     </div>
   </div>
 </div>
-<p class="chnote rv" style="text-align:center;margin-top:1.8rem;">Tarifs : 77€ (1 pers.) à 100€ (chambre Mélisse, 3 pers.) · Petit-déjeuner maison inclus · Taxe de séjour incluse</p>
+<p class="chnote rv" style="text-align:center;margin-top:1.8rem;">Tarifs 2027 : de 82€ (1 pers.) à 97€ (chambre Mélisse, 3 pers.) · Option twin (Sésame) : +3€ · Petit-déjeuner maison inclus · Taxe de séjour incluse</p>
+</section>
+
+<!-- PETIT-DÉJEUNER & PIQUE-NIQUE -->
+<section id="petitdej">
+<div class="pdj">
+  <h2 class="st">Petit-déjeuner <em>&amp; pique-nique</em></h2>
+  <p class="sb">De quoi bien commencer la journée, puis l’emporter avec vous sur les chemins.</p>
+  <div class="pdj-cols">
+    <div>
+      <h3>Le petit-déjeuner</h3>
+      <p class="sb">Fait maison et inclus dans le prix de votre nuit. Envie de salé ? Ajoutez l’une de ces options.</p>
+      <ul class="pdj-l">
+        <li><span>Œufs brouillés</span><b>6€</b></li>
+        <li><span>Assiette de charcuterie et fromage</span><b>6€</b></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Le pique-nique</h3>
+      <p class="sb">Un panier complet pour votre randonnée ou votre journée de visites.</p>
+      <ul class="pdj-l">
+        <li><span>Salade composée, wrap au poulet et cookie à l’avoine et au chocolat</span><b>10€</b></li>
+      </ul>
+    </div>
+  </div>
+  <p class="sb" style="margin-top:1.6rem">Options et pique-nique : prix par personne. <a href="#contact" style="color:var(--terra)">Ajoutez-les à votre demande de réservation</a>.</p>
+</div>
 </section>
 
 <!-- TABLE D'HÔTES -->
@@ -573,7 +595,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
       <div class="tf"><div class="tfi">🕯️</div><div><h4>Convivialité</h4><p>Grande table partagée, un moment d'échange inoubliable</p></div></div>
     </div>
     <div style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;">
-      <div class="pb"><span class="pbn">27€</span><div class="pbt">par personne<br>boissons en sus</div></div>
+      <div class="pb"><span class="pbn">28€</span><div class="pbt">par personne<br>boissons en sus</div></div>
       <span style="font-size:.73rem;color:rgba(255,255,255,.42);font-weight:300;line-height:1.7;">Sur réservation la veille<br>Petit-déjeuner inclus chaque matin</span>
     </div>
   </div>
@@ -643,7 +665,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     <div class="to-contact-block">
       <div class="to-contact-title">Réserver ou renseigner</div>
       <a href="tel:0581716077" class="to-contact-item"><span>📞</span><span>05 81 71 60 77</span></a>
-      <a href="mailto:maisonlembellie@gmail.com" class="to-contact-item" id="email-link-1"><span>✉️</span><span>maisonlembellie@gmail.com</span></a>
+      <span class="to-contact-item" id="email-link-1"><span>✉️</span><span>maisonlembellie@gmail.com</span></span>
     </div>
   </div>
   <div class="to-right rv">
@@ -657,7 +679,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
         <div class="to-menu-item to-menu-plus"><span class="to-menu-dot">+</span><span>Suggestions du jour selon arrivages</span></div>
       </div>
       <div class="to-price-row">
-        <span class="to-pn">27€</span>
+        <span class="to-pn">28€</span>
         <span class="to-pl">par personne<br>boissons en sus</span>
       </div>
     </div>
@@ -748,9 +770,9 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
     <p>Plongez 75 mètres sous terre pour une balade en barque sur une rivière souterraine, au cœur d'un monde minéral féérique. L'une des curiosités naturelles les plus extraordinaires d'Europe.</p>
     <div class="dir"><div class="dii">📍 <strong>20 km</strong></div><div class="dii">🚣 <strong>Rivière</strong> souterraine</div><div class="dii">🗓️ <strong>Avr.–nov.</strong></div></div>
   </div>
-  <a href="https://www.vallee-dordogne.com/la-vallee-de-la-dordogne/villes-et-villages/padirac" target="_blank" rel="noopener" class="dfi" style="order:2;background:linear-gradient(135deg,#0a1a2e,#0e2840);text-decoration:none;">
+  <div class="dfi" style="order:2;background:linear-gradient(135deg,#0a1a2e,#0e2840);">
     <div class="dfiic">🕳️</div><div class="dfin">Gouffre de Padirac</div><div class="dfid">À 20 km · ~25 min</div>
-  </a>
+  </div>
 </div>
 <div class="pmvh rv">
   <div class="pmvb">🏅 Les Plus Beaux Villages de France</div>
@@ -799,10 +821,10 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
         <label for="chambre">Chambre souhaitée</label>
         <select id="chambre" name="chambre">
           <option value="">— Sélectionnez —</option>
-          <option>Yuzu (77–82€/nuit)</option>
-          <option>Syrah (77–82€/nuit)</option>
-          <option>Sésame (77–82€/nuit)</option>
-          <option>Mélisse — 3 pers. (77–100€/nuit)</option>
+          <option>Yuzu (82–87€/nuit)</option>
+          <option>Syrah (82–87€/nuit)</option>
+          <option>Sésame (82–87€/nuit, twin +3€)</option>
+          <option>Mélisse — 3 pers. (87–97€/nuit)</option>
           <option>Pas de préférence</option>
         </select>
       </div>
@@ -818,7 +840,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
         <div class="fg" style="margin:0">
           <label for="table_dhotes">Table d'hôtes</label>
           <select id="table_dhotes" name="table_dhotes">
-            <option>Oui, le soir (27€/pers)</option>
+            <option>Oui, le soir (28€/pers)</option>
             <option>Non merci</option>
             <option>À préciser</option>
           </select>
@@ -828,9 +850,9 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
         <label for="table_ouverte">Table ouverte (week-end)</label>
         <select id="table_ouverte" name="table_ouverte">
           <option value="">— Pas concerné(e) —</option>
-          <option>Vendredi soir — dîner (27€/pers)</option>
-          <option>Samedi soir — dîner (27€/pers)</option>
-          <option>Dimanche midi — déjeuner (27€/pers)</option>
+          <option>Vendredi soir — dîner (28€/pers)</option>
+          <option>Samedi soir — dîner (28€/pers)</option>
+          <option>Dimanche midi — déjeuner (28€/pers)</option>
           <option>Plusieurs créneaux — à préciser</option>
         </select>
       </div>
@@ -853,8 +875,7 @@ body.js-ok .rv.vis{opacity:1;transform:translateY(0)}
 <p>© 2025 Maison L'Embellie · Tous droits réservés · Booking Award 9,6/10 · 2026 · Superhôte Airbnb depuis 2024</p>
 </footer>
 
-<script>
-document.body.classList.add('js-ok');
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // Navbar scroll
 const nb=document.getElementById('navbar');
 window.addEventListener('scroll',()=>nb.classList.toggle('sc',scrollY>40));
@@ -993,16 +1014,27 @@ async function handleSubmit(e) {
     btn.disabled = false;
   }
 }
-// Email links — construction dynamique
+// Email links — construction dynamique pour éviter l'obfuscation Cloudflare
 (function(){
   const u='maisonlembellie', d='gmail.com', m='mailto:'+u+'@'+d;
   [1,2,3].forEach(function(i){
     const el=document.getElementById('email-link-'+i);
     if(!el) return;
-    el.addEventListener('click', function(){ window.location.href=m; });
-    el.style.cursor='pointer';
+    const a=document.createElement('a');
+    a.href=m;
+    a.textContent=u+'@'+d;
+    a.style.cssText=el.style.cssText;
+    if(el.className) a.className=el.className;
+    el.parentNode.replaceChild(a,el);
   });
 })();
+
+const t = new Date().toISOString().split('T')[0];
+document.getElementById('arrivee').min = t;
+document.getElementById('depart').min = t;
+document.getElementById('arrivee').addEventListener('change', function(){
+  document.getElementById('depart').min = this.value;
+});
 </script>
 </body>
 </html>
